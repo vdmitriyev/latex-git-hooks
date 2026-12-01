@@ -1,6 +1,6 @@
 build
-tox==4.67.4
-pip==26.2.2
+tox==4.67.17
+pip==26.3
 black==26.10.1
 isort==9.0.2
 pytest==9.2.0
